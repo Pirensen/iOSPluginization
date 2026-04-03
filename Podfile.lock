@@ -1,0 +1,48 @@
+PODS:
+  - IMBaseModule (1.0.0):
+    - SnapKit (~> 5.0)
+  - IMChatModule (1.0.0):
+    - IMBaseModule
+  - IMCommunityModule (1.0.0):
+    - IMBaseModule
+  - IMHomeModule (1.0.0):
+    - IMBaseModule
+  - IMProfileModule (1.0.0):
+    - IMBaseModule
+  - SnapKit (5.7.1)
+
+DEPENDENCIES:
+  - IMBaseModule (from `./Modules/IMBaseModule`)
+  - IMChatModule (from `./Modules/IMChatModule`)
+  - IMCommunityModule (from `./Modules/IMCommunityModule`)
+  - IMHomeModule (from `./Modules/IMHomeModule`)
+  - IMProfileModule (from `./Modules/IMProfileModule`)
+  - SnapKit (~> 5.0)
+
+SPEC REPOS:
+  trunk:
+    - SnapKit
+
+EXTERNAL SOURCES:
+  IMBaseModule:
+    :path: "./Modules/IMBaseModule"
+  IMChatModule:
+    :path: "./Modules/IMChatModule"
+  IMCommunityModule:
+    :path: "./Modules/IMCommunityModule"
+  IMHomeModule:
+    :path: "./Modules/IMHomeModule"
+  IMProfileModule:
+    :path: "./Modules/IMProfileModule"
+
+SPEC CHECKSUMS:
+  IMBaseModule: 5941ded3e948ed944e066f1196a83c34b3f34cbb
+  IMChatModule: 40f3f05e622d1fc9962d13866d2fe47d80320926
+  IMCommunityModule: 01c5aed9dba0671f500f7f39f54131600c3fa695
+  IMHomeModule: e23e805d3f140a0c6a36c78ab3e33e15507b39d6
+  IMProfileModule: fb9016b6ed304a5a9a9ff6265bef7fbdeffb521f
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+
+PODFILE CHECKSUM: c6022b458694fc062358ed2768b64bae65b4b721
+
+COCOAPODS: 1.16.2
